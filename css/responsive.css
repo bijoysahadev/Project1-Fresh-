@@ -1,0 +1,211 @@
+/* Extra small devices (phones, 320px and up) */
+.hidden {
+    display: none;
+}
+@media (min-width:320px) and (max-width:575.99px) {
+    /* navbar starts */
+    .cotnainer .box {
+        width: auto;
+    }
+   .logopart {
+    width: 90px;
+   }
+   .menupart {
+    display: none;
+   }
+   nav {
+    display: flex;
+    justify-content: space-around;
+    
+   }
+   nav .cotnainer .box .buttonpart a {
+    padding: 15px 20px;
+    font-size: 16px;
+   }
+    /* navbar ends */
+    /* banner starts*/
+    .banner {
+	 padding: 50px 0px;
+	
+	
+}
+    .banner .cotnainer .box .left h1 {
+        font-size: 16px;
+        text-align: center;
+       
+    } 
+     .banner .cotnainer .box .left  p {
+        font-size: 12px;
+       
+    }
+    .banner .cotnainer .box .left .common-buttonpart{
+        text-align: center;
+    }
+.banner .cotnainer .box .left .common-buttonpart {
+	text-align: center;
+	margin-right: 120px;
+}
+.banner .cotnainer .box {
+flex-direction: column;
+ }
+.banner .cotnainer .box .right{
+  display: none;
+}
+.banner .cotnainer .box .left {
+    width: 100%;
+}
+.banner .cotnainer .box .left h1,
+.banner .cotnainer .box .left p {
+        width: 100%; 
+ }
+
+.common-buttonpart a {
+   
+    padding: 12px 91px;
+    background-color: black;
+    font-size: 15px;
+   
+}
+.common-buttonpart{
+    width: 100%;
+    margin: 0 auto;
+}
+     /* banner ends*/
+/* collection strts */
+.collection .cotnainer .box {
+    flex-direction: column;
+    row-gap: 30px;
+}
+.collection h2 {
+    font-size: 24px;
+    text-align: center;
+}
+/* collection ends */
+
+
+
+
+/* fashion starts */
+
+.fashion .cotnainer .box {
+    flex-direction: column;
+    row-gap: 30px;
+}
+.fashion .cotnainer .box .left 
+{
+    width: 100%;
+    text-align: center;
+   
+}
+.fashion .cotnainer .box .left img
+{
+    width: 100%;
+    text-align: center;
+   
+}
+.fashion .cotnainer .box .right {
+    width: 100%;
+    text-align: center;
+    margin-left: 0;
+}
+.fashion .cotnainer .box .right h3 {
+    width: 100%; 
+    font-size: 32px; 
+    padding-bottom: 20px;
+}
+.fashion .cotnainer .box .right p {
+    width: 100%; 
+    font-size: 16px;
+    margin-bottom: 40px; 
+}
+.fashion .cotnainer .box .price {
+    position: static; 
+    width: 100%;
+    height: auto; 
+    padding: 20px 0;
+    flex-direction: column; 
+    row-gap: 20px;
+    z-index: 1;
+    margin-top: 20px;
+}
+
+ .fashion .cotnainer .box .price .bijoy {
+    border-right: none;
+    border-bottom:  1px solid black;
+    width: 80%;
+    text-align: center;
+    padding-right: 0px;
+    padding-bottom: 10px;
+ }
+ .fashion .cotnainer .box .price .bijoy:last-child {
+    border-bottom: none;
+}
+.fashion .cotnainer .box .price h4 {
+    font-size: 40px;
+}
+
+.fashion .cotnainer .box .price p {
+    font-size: 18px;
+    width: 100%;
+}
+/* fashion ends */
+/* seller starrts */
+.seller {
+    transform: translateY(0); 
+    padding: 50px 0;
+    margin-top: 50px;
+}
+
+.seller .cotnainer .image {
+    display: none;
+}
+
+.seller .cotnainer .box {
+    flex-direction: column; 
+    row-gap: 40px;
+}
+.seller .cotnainer .box .left h4 {
+    width: 100%;
+    font-size: 32px;
+}
+.seller .cotnainer .box .left p {
+    width: 100%;
+    font-size: 16px;
+    padding-top: 20px;
+}
+.seller .cotnainer .box .right {
+    width: 100%;
+    flex-direction: column; 
+    align-items: center;
+    row-gap: 30px;
+}
+.seller .cotnainer .box .right .sweather {
+    width: 100%; 
+    max-width: 350px; 
+    height: auto;
+}
+.seller .cotnainer .box .right .sweather .cardimg {
+    height: 300px; 
+}
+.seller .cotnainer .box .right .sweather .cardimg img {
+    height: 100%;
+    object-fit: cover; 
+}
+
+.seller .cotnainer .box .right .sweather .cardcontent p span {
+    padding-left: 15px; 
+}
+/* seller starrts */
+
+
+
+    }
+
+    
+    
+
+   
+
+
+
+

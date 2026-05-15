@@ -1,15 +1,25 @@
+/* common css starts here */
 * {
  margin: 0px;
  padding: 0px;
  box-sizing: border-box;    
 }
+.body,html {
+    overflow-x: hidden;
+    width: 100%;
+}
 .cotnainer {
-    width: 1320px;
-    
-    margin: 0 auto; }
-
+    max-width: 1320px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px; /* Adds a little breathing room on the sides */
+}
 .box { display: flex;
   
+}
+.body,html {
+    overflow-x: hidden;
+    width: 100%;
 }
 ul,li {
     list-style: none;
@@ -17,6 +27,7 @@ ul,li {
 a {
     text-decoration: none;
 } 
+/* common css ends here */
    /*  navbar part css starts here */
 nav {
     background-color: #FAE3B6;
